@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>شريط التنقل العربي</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      xintegrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <button class="menu-btn d-lg-none" onclick="toggleMenu()">
+        <i class="fa-solid fa-bars fa-2x"></i>
+      </button>
+
+      <div class="right-nav d-none d-lg-block">
+        <ul>
+          <li><a href="#">الرئيسية</a></li>
+          <li><a href="#">الأقسام</a></li>
+          <li><a href="#">الآراء</a></li>
+          <li><a href="#">تواصل معنا</a></li>
+        </ul>
+      </div>
+
+      <div class="center-img">
+        <img src="./image/Frame 115.png" alt="logo" />
+      </div>
+
+      <div class="left-nav d-none d-lg-block">
+        <ul class="icons">
+          <li>
+            <a href="#"><i class="fa-regular fa-user"></i></a>
+          </li>
+          <li>
+            <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+          </li>
+          <li>
+            <a href="#"><i class="fa-regular fa-heart"></i></a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="dropdown-menu-mobile" id="mobile-menu">
+        <ul>
+          <li><a href="#">الرئيسية</a></li>
+          <li><a href="#">الأقسام</a></li>
+          <li><a href="#">الآراء</a></li>
+          <li><a href="#">تواصل معنا</a></li>
+        </ul>
+      </div>
+    </header>
+    <!-- tow section -->
+
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="./image/img + gradient.png" alt="صورة سيارة فاخرة" />
+          <div class="slide-content">
+            <div class="logo-img w-50">
+              <img src="./image/Group (8).png" alt="logo" />
+              <h3>مقايضة</h3>
+            </div>
+            <p >.خذ ما تحتاج...واعطى ما لا تحتاج...</p>
+            <a href="#" class="call-to-action-button"
+              >طلب مقايضة <span class="arrow-icon">←</span></a
+            >
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <img src="./image/img + gradient.png" alt="صورة سيارة فاخرة" />
+          <div class="slide-content">
+            <div class="logo-img w-50">
+              <img src="./image/Group (1).png" alt="logo" />
+              <h3>مقايضة</h3>
+            </div>
+            <p>مكان واحد.. يمكنك استبدال ما لا تحتاجه وشراء ما تحتاجه.</p>
+            <a href="#" class="call-to-action-button"
+              >طلب مقايضة <span class="arrow-icon">←</span></a
+            >
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <img src="./image/img + gradient.png" alt="صورة سيارة فاخرة" />
+          <div class="slide-content">
+            <div class="logo-img w-50">
+              <img src="./image/Group (1).png" alt="logo" />
+              <h3>مقايضة</h3>
+            </div>
+            <p>مكان واحد.. يمكنك استبدال ما لا تحتاجه وشراء ما تحتاجه.</p>
+            <a href="#" class="call-to-action-button"
+              >طلب مقايضة <span class="arrow-icon">←</span></a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper-pagination"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+    </div>
+
+    <!-- three srction -->
+    <section class="sections-container container mt-10 mb-10">
+      <div class="aksam">
+        <h1>الأقسام</h1>
+      </div>
+      <div class="allcard">
+        <div class="category-wrapper">
+          <div class="section-item">
+            <div class="section-icon">
+              <img src="./image/hugeicons_car-05.png" alt="أدوات كهربائية" />
+            </div>
+          </div>
+          <p>أدوات كهربائية</p>
+        </div>
+
+        <div class="category-wrapper">
+          <div class="section-item">
+            <div class="section-icon">
+              <img src="./image/hugeicons_electric-home-02.png" alt="عربيه" />
+            </div>
+          </div>
+          <p>أثاث</p>
+        </div>
+
+        <div class="category-wrapper">
+          <div class="section-item">
+            <div class="section-icon">
+              <img src="./image/solar_home-broken.png" alt="أثاث" />
+            </div>
+          </div>
+          <p>أثاث</p>
+        </div>
+        <div class="category-wrapper">
+          <div class="section-item">
+            <div class="section-icon">
+              <img src="./image/hugeicons_electric-home-02.png" alt="أثاث" />
+            </div>
+          </div>
+          <p>أثاث</p>
+        </div>
+        <div class="category-wrapper">
+          <div class="section-item">
+            <div class="section-icon">
+              <img src="./image/hugeicons_car-05.png" alt="أثاث" />
+            </div>
+          </div>
+          <p>أثاث</p>
+        </div>
+        <div class="category-wrapper">
+          <div class="section-item icones">
+            <div class="section-icon">
+              <i class="fas fa-arrow-left"></i>
+            </div>
+          </div>
+          <p>عرض الكل</p>
+        </div>
+      </div>
+    </section>
+    <!-- four -->
+    <section class="featured-requests-section ">
+      <div class="section-header">
+        <h2>طلبات المقايضة المميزة</h2>
+        <a href="#" class="view-all-button">
+          عرض كل الطلبات <i class="fa-solid fa-arrow-left"></i>
+        </a>
+      </div>
+
+      <div class="requests-swiper-container">
+        <div class="swiper requests-swiper">
+          <div class="swiper-wrapper all-slider">
+            <!-- الكارت الأول -->
+            <div class="swiper-slide">
+              <div class="card">
+                <div class="card-image">
+                  <div class="heart"><i class="fas fa-heart"></i></div>
+                  <div class="featured-label">مميز</div>
+                  <img src="./image/download.jpg" alt="سيارة هونداي" />
+                </div>
+                <div class="card-content">
+                  <h3>سيارة هونداي 2008</h3>
+                  <p>
+                    البديل
+                    <i class="fas fa-right-left" style="color: #007bff"></i>
+                    المطلوب
+                  </p>
+                  <p>قطع غيار أصلية ومحرك بحالة ممتازة.</p>
+                  <a href="#" class="contact-button">تواصل</a>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="card">
+                <div class="card-image">
+                  <div class="heart"><i class="fas fa-heart"></i></div>
+                  <div class="featured-label">مميز</div>
+                  <img src="./image/download (2).jpg" alt="سيارة هونداي" />
+                </div>
+                <div class="card-content">
+                  <h3>سيارة هونداي 2008</h3>
+                  <p>
+                    البديل
+                    <i class="fas fa-right-left" style="color: #007bff"></i>
+                    المطلوب
+                  </p>
+                  <p>قطع غيار أصلية ومحرك بحالة ممتازة.</p>
+                  <a href="#" class="contact-button">تواصل</a>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="card">
+                <div class="card-image">
+                  <div class="heart"><i class="fas fa-heart"></i></div>
+                  <div class="featured-label">مميز</div>
+                  <img src="./image/download (2).jpg" alt="سيارة هونداي" />
+                </div>
+                <div class="card-content">
+                  <h3>سيارة هونداي 2008</h3>
+                  <p>
+                    البديل
+                    <i class="fas fa-right-left" style="color: #007bff"></i>
+                    المطلوب
+                  </p>
+                  <p>قطع غيار أصلية ومحرك بحالة ممتازة.</p>
+                  <a href="#" class="contact-button">تواصل</a>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="card">
+                <div class="card-image">
+                  <div class="heart"><i class="fas fa-heart"></i></div>
+                  <div class="featured-label">مميز</div>
+                  <img src="./image/download (1).jpg" alt="سيارة هونداي" />
+                </div>
+                <div class="card-content">
+                  <h3>سيارة هونداي 2008</h3>
+                  <p>
+                    البديل
+                    <i class="fas fa-right-left" style="color: #007bff"></i>
+                    المطلوب
+                  </p>
+                  <p>قطع غيار أصلية ومحرك بحالة ممتازة.</p>
+                  <a href="#" class="contact-button">تواصل</a>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="card">
+                <div class="card-image">
+                  <div class="heart"><i class="fas fa-heart"></i></div>
+                  <div class="featured-label">مميز</div>
+                  <img src="./image/download (1).jpg" alt="سيارة هونداي" />
+                </div>
+                <div class="card-content">
+                  <h3>سيارة هونداي 2008</h3>
+                  <p>
+                    البديل
+                    <i class="fas fa-right-left" style="color: #007bff"></i>
+                    المطلوب
+                  </p>
+                  <p>قطع غيار أصلية ومحرك بحالة ممتازة.</p>
+                  <a href="#" class="contact-button">تواصل</a>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="card">
+                <div class="card-image">
+                  <div class="heart"><i class="fas fa-heart"></i></div>
+                  <div class="featured-label">مميز</div>
+                  <img src="./image/download (1).jpg" alt="سيارة هونداي" />
+                </div>
+                <div class="card-content">
+                  <h3>سيارة هونداي 2008</h3>
+                  <p>
+                    البديل
+                    <i class="fas fa-right-left" style="color: #007bff"></i>
+                    المطلوب
+                  </p>
+                  <p>قطع غيار أصلية ومحرك بحالة ممتازة.</p>
+                  <a href="#" class="contact-button">تواصل</a>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="card">
+                <div class="card-image">
+                  <div class="heart"><i class="fas fa-heart"></i></div>
+                  <div class="featured-label">مميز</div>
+                  <img src="./image/download (1).jpg" alt="سيارة هونداي" />
+                </div>
+                <div class="card-content">
+                  <h3>سيارة هونداي 2008</h3>
+                  <p>
+                    البديل
+                    <i class="fas fa-right-left" style="color: #007bff"></i>
+                    المطلوب
+                  </p>
+                  <p>قطع غيار أصلية ومحرك بحالة ممتازة.</p>
+                  <a href="#" class="contact-button">تواصل</a>
+                </div>
+              </div>
+            </div>
+            <!-- كرري باقي الكروت هنا بنفس الشكل -->
+          </div>
+        </div>
+
+        <!-- أزرار التنقل -->
+        <div class="requests-button-prev">
+          <i class="fas fa-chevron-left"></i>
+        </div>
+        <div class="requests-button-next">
+          <i class="fas fa-chevron-right"></i>
+        </div>
+      </div>
+    </section>
+    <!-- foor tow -->
+    <section class="featured-offers-section mt-5 mb-5">
+      <div class="section-header">
+        <h2>أخر طلبات المقايضه</h2>
+        <a href="#" class="view-all-button">
+          عرض كل العروض <i class="fa-solid fa-arrow-left"></i>
+        </a>
+      </div>
+
+      <div class="offers-swiper-container">
+        <div class="swiper offers-swiper">
+          <div class="swiper-wrapper offers-slider">
+            <!-- الكارت الأول -->
+            <div class="swiper-slide">
+              <div class="card">
+                <div class="card-image">
+                  <div class="heart"><i class="fas fa-heart"></i></div>
+                  <div class="featured-label">مميز</div>
+                  <img src="./image/download.jpg" alt="سيارة هونداي" />
+                </div>
+                <div class="card-content">
+                  <h3>سيارة هونداي 2008</h3>
+                  <p>
+                    البديل
+                    <i class="fas fa-right-left" style="color: #007bff"></i>
+                    المطلوب
+                  </p>
+                  <p>قطع غيار أصلية ومحرك بحالة ممتازة.</p>
+                  <a href="#" class="contact-button">تواصل</a>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="card">
+                <div class="card-image">
+                  <div class="heart"><i class="fas fa-heart"></i></div>
+                  <div class="featured-label">مميز</div>
+                  <img src="./image/download.jpg" alt="سيارة هونداي" />
+                </div>
+                <div class="card-content">
+                  <h3>سيارة هونداي 2008</h3>
+                  <p>
+                    البديل
+                    <i class="fas fa-right-left" style="color: #007bff"></i>
+                    المطلوب
+                  </p>
+                  <p>قطع غيار أصلية ومحرك بحالة ممتازة.</p>
+                  <a href="#" class="contact-button">تواصل</a>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="card">
+                <div class="card-image">
+                  <div class="heart"><i class="fas fa-heart"></i></div>
+                  <div class="featured-label">مميز</div>
+                  <img src="./image/download.jpg" alt="سيارة هونداي" />
+                </div>
+                <div class="card-content">
+                  <h3>سيارة هونداي 2008</h3>
+                  <p>
+                    البديل
+                    <i class="fas fa-right-left" style="color: #007bff"></i>
+                    المطلوب
+                  </p>
+                  <p>قطع غيار أصلية ومحرك بحالة ممتازة.</p>
+                  <a href="#" class="contact-button">تواصل</a>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="card">
+                <div class="card-image">
+                  <div class="heart"><i class="fas fa-heart"></i></div>
+                  <div class="featured-label">مميز</div>
+                  <img src="./image/download.jpg" alt="سيارة هونداي" />
+                </div>
+                <div class="card-content">
+                  <h3>سيارة هونداي 2008</h3>
+                  <p>
+                    البديل
+                    <i class="fas fa-right-left" style="color: #007bff"></i>
+                    المطلوب
+                  </p>
+                  <p>قطع غيار أصلية ومحرك بحالة ممتازة.</p>
+                  <a href="#" class="contact-button">تواصل</a>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="card">
+                <div class="card-image">
+                  <div class="heart"><i class="fas fa-heart"></i></div>
+                  <div class="featured-label">مميز</div>
+                  <img src="./image/download.jpg" alt="سيارة هونداي" />
+                </div>
+                <div class="card-content">
+                  <h3>سيارة هونداي 2008</h3>
+                  <p>
+                    البديل
+                    <i class="fas fa-right-left" style="color: #007bff"></i>
+                    المطلوب
+                  </p>
+                  <p>قطع غيار أصلية ومحرك بحالة ممتازة.</p>
+                  <a href="#" class="contact-button">تواصل</a>
+                </div>
+              </div>
+            </div>
+            <!-- كرري باقي الكروت هنا بنفس الشكل -->
+          </div>
+        </div>
+
+        <!-- أزرار التنقل -->
+        <div class="offers-button-prev">
+          <i class="fas fa-chevron-left"></i>
+        </div>
+        <div class="offers-button-next">
+          <i class="fas fa-chevron-right"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- five section -->
+    <div class="container">
+      <div class="row">
+        <div class="col-md-8">
+          <div class="request-right">
+            <h2>طلب مقايضة جديدة</h2>
+            <div class="request-form">
+              <form action="#" method="post">
+                <div class="form-columns">
+                  <div class="form-column">
+                    <div class="form-group">
+                      <label for="name">الاسم</label>
+                      <input type="text" id="name" name="name" required />
+                    </div>
+                    <div class="form-group">
+                      <label for="address">العنوان</label>
+                      <input type="text" id="address" name="address" required />
+                    </div>
+                    <div class="form-group">
+                      <label for="phone">رقم الموبايل</label>
+                      <input type="tel" id="phone" name="phone" required />
+                    </div>
+                    <div class="form-group">
+                      <label for="whatsapp">رقم الموبايل والواتساب</label>
+                      <input type="tel" id="whatsapp" name="whatsapp" />
+                    </div>
+                    <div class="form-group">
+                      <label for="item-name">اسم السلعة</label>
+                      <input
+                        type="text"
+                        id="item-name"
+                        name="item-name"
+                        required
+                      />
+                    </div>
+                    <div class="form-group">
+                      <label for="item-description">وصف السلعة</label>
+                      <textarea
+                        id="item-description"
+                        name="item-description"
+                        rows="4"
+                      ></textarea>
+                    </div>
+                  </div>
+
+                  <div class="form-column">
+                    <div class="form-group">
+                      <label for="request-title">البديل المطلوب</label>
+                      <input
+                        type="text"
+                        id="request-title"
+                        name="request-title"
+                        required
+                      />
+                    </div>
+                    <div class="form-group">
+                      <label for="new-request-title"
+                        >عنوان البديل المطلوب</label
+                      >
+                      <input
+                        type="text"
+                        id="new-request-title"
+                        name="new-request-title"
+                        required
+                      />
+                    </div>
+                    <div class="form-group">
+                      <label for="details">تفاصيل أخرى</label>
+                      <textarea id="details" name="details" rows="4"></textarea>
+                    </div>
+                  </div>
+                </div>
+
+                <button type="submit">قدم طلبك الآن</button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 socielleft">
+          <div class="contact-info">
+            <h3>تواصل معنا</h3>
+            <div class="contact-items-container contact-numbers">
+              <div class="contact-item">
+                <a href="tel:+96666201248" class="icon-link">
+                  <div class="icon-bg">
+                    <i class="fab fa-whatsapp"></i>
+                  </div>
+                </a>
+                <a href="tel:+96666201248" class="number-link">
+                  <p class="number-text">+96666201248</p>
+                </a>
+              </div>
+              <div class="contact-item">
+                <a href="tel:+96666467891" class="icon-link">
+                  <div class="icon-bg">
+                    <i class="fas fa-phone-alt"></i>
+                  </div>
+                </a>
+                <a href="tel:+96666467891" class="number-link">
+                  <p class="number-text">+96666467891</p>
+                </a>
+              </div>
+              <div class="contact-item">
+                <a href="tel:009666467891" class="icon-link">
+                  <div class="icon-bg">
+                    <i class="fas fa-mobile-alt"></i>
+                  </div>
+                </a>
+                <a href="tel:009666467891" class="number-link">
+                  <p class="number-text">009666467891</p>
+                </a>
+              </div>
+            </div>
+            <div class="social-icons">
+              <a href="#">
+                <div class="icon-bg">
+                  <i class="fab fa-tiktok"></i>
+                </div>
+              </a>
+              <a href="#">
+                <div class="icon-bg">
+                  <i class="fab fa-whatsapp"></i>
+                </div>
+              </a>
+              <a href="#">
+                <div class="icon-bg">
+                  <i class="fab fa-instagram"></i>
+                </div>
+              </a>
+              <a href="#">
+                <div class="icon-bg">
+                  <i class="fab fa-snapchat-ghost"></i>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- six -->
+    <div class="container">
+      <div class="gallery-row">
+        <div class="gallery-column col-md-6">
+          <img
+            src="./image/Frame 45.png"
+            alt="صورة توضيحية رقم 1"
+            class="gallery-image img-fluid my-3"
+          />
+        </div>
+
+        <div class="gallery-column col-md-6">
+          <img
+            src="./image/Frame 44.png"
+            alt="صورة توضيحية رقم 2"
+            class="gallery-image img-fluid my-3"
+          />
+        </div>
+      </div>
+    </div>
+    <!-- seven -->
+    <footer class="main-footer">
+      <div class="footer-container">
+        <div class="footer-column about-us">
+          <div class="footer-logo">
+            <img src="./image/Frame 114.png" alt="مقايضة شعار" />
+          </div>
+          <p>
+            منصة "مقايضة" تهدف لتمكين الأفراد والمؤسسات من تبادل السلع والخدمات
+            بسهولة وفعالية. نحن نؤمن بقوة المقايضة كبديل مستدام وذكي للشراء
+            التقليدي.
+          </p>
+          <div class="social-icons">
+            <a href="#" aria-label="فيسبوك"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="#" aria-label="تويتر"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="إنستغرام"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="#" aria-label="لينكد إن"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+          </div>
+        </div>
+
+        <div class="footer-column contact-info">
+          <div class="contact-items-container contact-numbers">
+            <h3>تواصل معنا</h3>
+
+            <div class="contact-item">
+              <a href="tel:+96666201248" class="icon-link">
+                <div class="icon-bg">
+                  <i class="fab fa-whatsapp"></i>
+                </div>
+              </a>
+              <a href="tel:+96666201248" class="number-link">
+                <p class="number-text">+96666201248</p>
+              </a>
+            </div>
+            <div class="contact-item">
+              <a href="tel:+96666467891" class="icon-link">
+                <div class="icon-bg">
+                  <i class="fas fa-phone-alt"></i>
+                </div>
+              </a>
+              <a href="tel:+96666467891" class="number-link">
+                <p class="number-text">+96666467891</p>
+              </a>
+            </div>
+            <div class="contact-item">
+              <a href="tel:009666467891" class="icon-link">
+                <div class="icon-bg">
+                  <i class="fas fa-mobile-alt"></i>
+                </div>
+              </a>
+              <a href="tel:009666467891" class="number-link">
+                <p class="number-text">009666467891</p>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          <p>جميع الحقوق محفوظة لمقايضة 2025</p>
+        </div>
+        <div class="payment-icons">
+          <img src="./image/Vector.png" alt="فيزا" />
+          <img src="./image/logos_apple-pay.png" alt="ماستركارد" />
+          <img src="./image/Group (1).png" alt="آبل باي" />
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./main.js"></script>
+    <!-- استدعاء ملف Bootstrap JS مع Popper المدمج -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      xintegrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
